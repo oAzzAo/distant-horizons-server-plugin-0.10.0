@@ -1,0 +1,11 @@
+services:
+  maven:
+    build:
+      context: .
+
+      args:
+        UID: ${UID}
+        GID: ${GID}
+
+    volumes:
+      - ./:/app
